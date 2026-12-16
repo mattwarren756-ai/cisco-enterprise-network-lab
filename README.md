@@ -5,7 +5,7 @@ A multi-site enterprise network designed and implemented using Cisco Packet Trac
 
 ![Enterprise network topology](Enterprise_Topology.png)
 
-**Portfolio report:** [PDF](Multi-Site_Network_Report.pdf) | [Word](Multi-Site_Network_Report.docx)
+ **Portfolio report:** [Read the PDF report](Multi-Site_Network_Report.pdf)
 
 **Packet Tracer project:** [Download project](<Multi-Site Enterprise Network_Packet Tracer.pkt>)
 
