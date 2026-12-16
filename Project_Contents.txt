@@ -1,0 +1,26 @@
+ MULTI-SITE ENTERPRISE NETWORK PORTFOLIO
+Cisco Packet Tracer
+
+Contents
+- Multi-Site_Network_Report.docx: editable portfolio report
+- Multi-Site Enterprise Network_Packet Tracer.pkt: complete Cisco Packet Tracer project
+- Multi-Site_Network_Report.pdf: PDF report
+- Enterprise_Topology.png: overall site/WAN logical overview
+- HQ_Topology.png: HQ logical diagram (central services connected through HQ-ASW4)
+- Regional_Topology.png: Regional logical diagram
+- Remote_SO_Topology.png: Remote Small Office logical diagram
+- Original_Packet_Tracer_Evidence/: original topology screenshots
+
+
+
+
+WAN topology shown
+- HQ-R1 to REG-R1
+- HQ-R2 to REG-R1
+- HQ-R2 to REMOTE-SO-R1
+No direct Regional-to-Remote Small Office WAN link is shown.
+### Packet Tracer Project
+
+The complete Cisco Packet Tracer project file (`.pkt`) is included in this repository, alongside the network topology diagrams, implementation documentation and supporting evidence.
+
+Logical diagrams are simplified views, not port-by-port cabling maps. The original screenshots are included as supporting evidence.
